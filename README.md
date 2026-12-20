@@ -80,10 +80,9 @@ and analyses of behaviorally similar sessions.
 Projects population activity onto value- and choice-coding
 dimensions derived from the same or the other motor system.
 
-The script generates state-space trajectories, quantifies
-the separation between low- and high-value representations,
-and compares within- and cross-motor-system readout for
-both saccade and reach trials.
+The script quantifies the separation between low- and high-value
+representations, and compares within- and cross-motor-system readout
+for both saccade and reach trials.
 
 ### SVM_WithinAndCrossSystemDecoding.m
 
